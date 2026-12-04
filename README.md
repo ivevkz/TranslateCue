@@ -1,2 +1,13 @@
 # TranslateCue
-Download TranslateCue, a local Windows translator by ivevkz.
+
+Локальный переводчик выделенного текста и области экрана для Windows.
+
+**[Скачать последний выпуск](https://github.com/ivevkz/TranslateCue/releases/latest)** · [Все выпуски](https://github.com/ivevkz/TranslateCue/releases)
+
+- **Ctrl+Shift+Пробел** переводит выделенный текст.
+- **Ctrl+Alt+Пробел** открывает рамку распознавания области экрана.
+- Значок в трее открывает настройки языков и горячих клавиш. В меню **О программе** можно проверить и установить обновление.
+
+Для запуска нужны Windows 10 версии 2004 или новее либо Windows 11 x64, .NET 10 Desktop Runtime и локальная текстовая модель в Ollama. Снимок области обрабатывается в памяти средствами Windows OCR. Текст перевода обрабатывает локальная модель Ollama.
+
+Автор · [ivevkz](https://github.com/ivevkz)
